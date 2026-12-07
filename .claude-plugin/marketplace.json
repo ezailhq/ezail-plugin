@@ -1,0 +1,15 @@
+{
+  "name": "ezail",
+  "description": "The official Ezail plugin: ask your Ezail executive assistant from Claude.",
+  "owner": {
+    "name": "Ezail",
+    "email": "hello@ezail.com"
+  },
+  "plugins": [
+    {
+      "name": "ezail",
+      "source": "./",
+      "description": "Ask your Ezail executive assistant about your email, calendar, contacts, files, projects and team, or hand it tasks."
+    }
+  ]
+}

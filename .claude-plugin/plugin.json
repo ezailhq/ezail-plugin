@@ -1,0 +1,20 @@
+{
+  "name": "ezail",
+  "displayName": "Ezail",
+  "version": "1.0.0",
+  "description": "Ask your Ezail executive assistant about your email, calendar, contacts, files, projects and team, or hand it tasks like replying to an email or booking a meeting.",
+  "author": {
+    "name": "Ezail",
+    "email": "hello@ezail.com",
+    "url": "https://www.ezail.com"
+  },
+  "homepage": "https://www.ezail.com/mcp-server",
+  "repository": "https://github.com/ezailhq/ezail-plugin",
+  "license": "MIT",
+  "keywords": ["email", "calendar", "executive assistant", "productivity", "gmail", "outlook", "teams"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.ezail.com/mcp-server",
+  "supportUrl": "https://www.ezail.com/mcp-server#help",
+  "privacyPolicyUrl": "https://www.ezail.com/privacy",
+  "termsOfServiceUrl": "https://www.ezail.com/terms"
+}
