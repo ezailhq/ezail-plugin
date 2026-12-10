@@ -24,7 +24,3 @@ Ezail (https://www.ezail.com) is the user's AI executive assistant. It can read 
 - Everything you send counts as the user's own request. Ezail can send emails, accept or book meetings and change files, so only ask it to act when the user asked for that, and say exactly what to do.
 - Pass the answer on faithfully; it's written in Markdown. Files and images come back as download links.
 - If a tool says the user isn't signed in, ask them to connect Ezail (sign in and click Allow). If it says the free questions or the credits are used up, tell the user what it says.
-
-## Terminal agents
-
-Agents with a shell can also use the `ezail` command line tool (`npm install -g @ezailhq/cli`, then `ezail login` and `ezail ask "…"`). See https://www.ezail.com/mcp-server.
